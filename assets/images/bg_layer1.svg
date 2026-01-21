@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" preserveAspectRatio="none">
+  <!-- Background Layer 1: Dark Sky with Distant Volcanoes (Furthest back) -->
+  <defs>
+    <!-- Sky gradient -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0505"/>
+      <stop offset="40%" style="stop-color:#1a0a0a"/>
+      <stop offset="70%" style="stop-color:#2d1515"/>
+      <stop offset="100%" style="stop-color:#4a2020"/>
+    </linearGradient>
+    
+    <!-- Volcano gradient -->
+    <linearGradient id="volcanoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1010"/>
+      <stop offset="100%" style="stop-color:#0a0505"/>
+    </linearGradient>
+    
+    <!-- Lava glow -->
+    <radialGradient id="lavaGlow" cx="50%" cy="0%" r="80%">
+      <stop offset="0%" style="stop-color:#FF4400;stop-opacity:0.6"/>
+      <stop offset="50%" style="stop-color:#FF2200;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#FF0000;stop-opacity:0"/>
+    </radialGradient>
+    
+    <!-- Star filter -->
+    <filter id="starGlow">
+      <feGaussianBlur stdDeviation="1"/>
+    </filter>
+  </defs>
+  
+  <!-- Sky background -->
+  <rect x="0" y="0" width="800" height="600" fill="url(#skyGrad)"/>
+  
+  <!-- Ominous red clouds -->
+  <g fill="#2a0a0a" opacity="0.5">
+    <ellipse cx="100" cy="80" rx="120" ry="40"/>
+    <ellipse cx="300" cy="60" rx="150" ry="50"/>
+    <ellipse cx="550" cy="90" rx="130" ry="45"/>
+    <ellipse cx="750" cy="70" rx="100" ry="35"/>
+  </g>
+  <g fill="#1a0505" opacity="0.6">
+    <ellipse cx="200" cy="120" rx="140" ry="35"/>
+    <ellipse cx="450" cy="100" rx="120" ry="40"/>
+    <ellipse cx="680" cy="130" rx="110" ry="30"/>
+  </g>
+  
+  <!-- Distant stars (dim, hellish) -->
+  <g fill="#FF6644" filter="url(#starGlow)" opacity="0.4">
+    <circle cx="50" cy="30" r="1"/>
+    <circle cx="150" cy="50" r="0.8"/>
+    <circle cx="280" cy="25" r="1.2"/>
+    <circle cx="400" cy="40" r="0.9"/>
+    <circle cx="520" cy="20" r="1"/>
+    <circle cx="650" cy="55" r="0.7"/>
+    <circle cx="750" cy="35" r="1.1"/>
+  </g>
+  
+  <!-- Distant Volcano 1 (left) -->
+  <g>
+    <path d="M-50 600 L80 350 L120 360 L150 340 L280 600 Z" fill="url(#volcanoGrad)"/>
+    <ellipse cx="115" cy="350" rx="40" ry="20" fill="url(#lavaGlow)"/>
+    <!-- Eruption glow -->
+    <ellipse cx="115" cy="320" rx="15" ry="30" fill="#FF4400" opacity="0.3"/>
+  </g>
+  
+  <!-- Distant Volcano 2 (center-left) -->
+  <g>
+    <path d="M200 600 L320 400 L360 420 L400 380 L420 400 L550 600 Z" fill="url(#volcanoGrad)"/>
+    <ellipse cx="380" cy="395" rx="35" ry="18" fill="url(#lavaGlow)"/>
+  </g>
+  
+  <!-- Distant Volcano 3 (center-right, erupting) -->
+  <g>
+    <path d="M480 600 L580 320 L620 340 L660 300 L700 330 L800 600 Z" fill="url(#volcanoGrad)"/>
+    <ellipse cx="630" cy="310" rx="50" ry="25" fill="url(#lavaGlow)"/>
+    <!-- Active eruption -->
+    <ellipse cx="630" cy="260" rx="20" ry="50" fill="#FF6600" opacity="0.4"/>
+    <ellipse cx="630" cy="220" rx="12" ry="40" fill="#FF8800" opacity="0.3"/>
+    <!-- Lava particles -->
+    <circle cx="615" cy="200" r="4" fill="#FF6600" opacity="0.6"/>
+    <circle cx="645" cy="180" r="3" fill="#FF8800" opacity="0.5"/>
+    <circle cx="625" cy="160" r="2" fill="#FFAA00" opacity="0.4"/>
+  </g>
+  
+  <!-- Distant Volcano 4 (right edge) -->
+  <g>
+    <path d="M720 600 L820 450 L900 600 Z" fill="url(#volcanoGrad)"/>
+    <ellipse cx="820" cy="455" rx="30" ry="15" fill="url(#lavaGlow)"/>
+  </g>
+  
+  <!-- Atmospheric haze at bottom -->
+  <rect x="0" y="500" width="800" height="100" fill="url(#lavaGlow)" opacity="0.2"/>
+</svg>

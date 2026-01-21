@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" preserveAspectRatio="none">
+  <!-- Background Layer 2: Mid-ground Rock Formations and Lava Lakes -->
+  <defs>
+    <!-- Rock gradient -->
+    <linearGradient id="rockGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d1a1a"/>
+      <stop offset="100%" style="stop-color:#1a0f0f"/>
+    </linearGradient>
+    
+    <!-- Lava lake gradient -->
+    <linearGradient id="lavaLakeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6600"/>
+      <stop offset="30%" style="stop-color:#FF4400"/>
+      <stop offset="70%" style="stop-color:#CC2200"/>
+      <stop offset="100%" style="stop-color:#991100"/>
+    </linearGradient>
+    
+    <!-- Lava surface glow -->
+    <radialGradient id="lavaHotspot" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFAA00"/>
+      <stop offset="50%" style="stop-color:#FF6600"/>
+      <stop offset="100%" style="stop-color:#FF4400"/>
+    </radialGradient>
+    
+    <!-- Rock highlight -->
+    <linearGradient id="rockHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3d2525"/>
+      <stop offset="100%" style="stop-color:#2d1a1a"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Transparent background to see layer 1 -->
+  <rect x="0" y="0" width="800" height="600" fill="transparent"/>
+  
+  <!-- Rock formation 1 (left) -->
+  <g>
+    <path d="M-30 600 L0 480 L30 500 L60 450 L100 470 L120 430 L160 460 L200 600 Z" 
+          fill="url(#rockGrad2)"/>
+    <path d="M0 480 L30 500 L60 450" fill="url(#rockHighlight)" opacity="0.3"/>
+  </g>
+  
+  <!-- Lava lake 1 -->
+  <g>
+    <ellipse cx="280" cy="550" rx="100" ry="30" fill="url(#lavaLakeGrad)"/>
+    <ellipse cx="260" cy="545" rx="15" ry="8" fill="url(#lavaHotspot)" opacity="0.8"/>
+    <ellipse cx="300" cy="555" rx="12" ry="6" fill="url(#lavaHotspot)" opacity="0.7"/>
+    <!-- Lava bubbles -->
+    <circle cx="250" cy="548" r="4" fill="#FFCC00" opacity="0.6"/>
+    <circle cx="310" cy="552" r="3" fill="#FFAA00" opacity="0.5"/>
+  </g>
+  
+  <!-- Rock formation 2 (center-left) -->
+  <g>
+    <path d="M180 600 L220 520 L260 540 L290 480 L330 510 L370 470 L410 500 L450 600 Z" 
+          fill="url(#rockGrad2)"/>
+    <!-- Glowing cracks -->
+    <path d="M260 540 L270 560 L265 580" stroke="#FF4400" stroke-width="2" fill="none" opacity="0.6"/>
+    <path d="M330 510 L340 540 L335 570" stroke="#FF3300" stroke-width="2" fill="none" opacity="0.5"/>
+  </g>
+  
+  <!-- Rock spire (center) -->
+  <g>
+    <path d="M420 600 L450 400 L470 420 L490 380 L510 410 L530 600 Z" 
+          fill="url(#rockGrad2)"/>
+    <path d="M450 400 L470 420 L490 380" fill="url(#rockHighlight)" opacity="0.4"/>
+  </g>
+  
+  <!-- Lava lake 2 (larger) -->
+  <g>
+    <ellipse cx="600" cy="560" rx="140" ry="35" fill="url(#lavaLakeGrad)"/>
+    <ellipse cx="560" cy="555" rx="20" ry="10" fill="url(#lavaHotspot)" opacity="0.9"/>
+    <ellipse cx="620" cy="565" rx="18" ry="8" fill="url(#lavaHotspot)" opacity="0.8"/>
+    <ellipse cx="680" cy="558" rx="15" ry="7" fill="url(#lavaHotspot)" opacity="0.7"/>
+    <!-- Lava bubbles -->
+    <circle cx="540" cy="560" r="5" fill="#FFDD00" opacity="0.7"/>
+    <circle cx="590" cy="552" r="3" fill="#FFCC00" opacity="0.6"/>
+    <circle cx="660" cy="568" r="4" fill="#FFBB00" opacity="0.6"/>
+  </g>
+  
+  <!-- Rock formation 3 (right) -->
+  <g>
+    <path d="M700 600 L730 480 L760 510 L790 450 L820 480 L850 600 Z" 
+          fill="url(#rockGrad2)"/>
+    <!-- Glowing crack -->
+    <path d="M760 510 L770 550 L765 590" stroke="#FF4400" stroke-width="2" fill="none" opacity="0.5"/>
+  </g>
+  
+  <!-- Floating embers/ash particles -->
+  <g fill="#FF6600" opacity="0.4">
+    <circle cx="100" cy="400" r="2"/>
+    <circle cx="250" cy="350" r="1.5"/>
+    <circle cx="400" cy="420" r="2"/>
+    <circle cx="550" cy="380" r="1.8"/>
+    <circle cx="700" cy="400" r="2"/>
+  </g>
+  <g fill="#FF8800" opacity="0.3">
+    <circle cx="150" cy="320" r="1.5"/>
+    <circle cx="350" cy="300" r="1.2"/>
+    <circle cx="500" cy="350" r="1.8"/>
+    <circle cx="650" cy="280" r="1.5"/>
+  </g>
+</svg>

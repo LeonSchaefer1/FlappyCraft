@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" preserveAspectRatio="none">
+  <!-- Background Layer 3: Foreground Lava Rivers, Smoke, Closest Details -->
+  <defs>
+    <!-- Lava river gradient -->
+    <linearGradient id="lavaRiverGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF6600"/>
+      <stop offset="25%" style="stop-color:#FF8800"/>
+      <stop offset="50%" style="stop-color:#FFAA00"/>
+      <stop offset="75%" style="stop-color:#FF8800"/>
+      <stop offset="100%" style="stop-color:#FF6600"/>
+    </linearGradient>
+    
+    <!-- Dark rock for foreground -->
+    <linearGradient id="fgRockGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0a0a"/>
+      <stop offset="100%" style="stop-color:#0d0505"/>
+    </linearGradient>
+    
+    <!-- Smoke/steam gradient -->
+    <radialGradient id="smokeGrad" cx="50%" cy="100%" r="100%">
+      <stop offset="0%" style="stop-color:#2a1515;stop-opacity:0.6"/>
+      <stop offset="50%" style="stop-color:#1a0a0a;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#0a0505;stop-opacity:0"/>
+    </radialGradient>
+    
+    <!-- Lava glow filter -->
+    <filter id="lavaGlowFilter">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Transparent background -->
+  <rect x="0" y="0" width="800" height="600" fill="transparent"/>
+  
+  <!-- Lava river 1 (flowing from left) -->
+  <g filter="url(#lavaGlowFilter)">
+    <path d="M-20 580 Q100 560 200 575 Q300 590 400 570 Q500 550 600 580 Q700 610 820 590" 
+          stroke="url(#lavaRiverGrad)" stroke-width="25" fill="none" stroke-linecap="round"/>
+    <!-- Bright center of lava -->
+    <path d="M-20 580 Q100 560 200 575 Q300 590 400 570 Q500 550 600 580 Q700 610 820 590" 
+          stroke="#FFCC00" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  
+  <!-- Foreground rock silhouette (left) -->
+  <path d="M-50 600 L-20 550 L20 570 L50 530 L90 560 L120 600 Z" 
+        fill="url(#fgRockGrad)"/>
+  
+  <!-- Foreground rock silhouette (right) -->
+  <path d="M680 600 L710 540 L750 570 L780 520 L820 550 L850 600 Z" 
+        fill="url(#fgRockGrad)"/>
+  
+  <!-- Small foreground rocks -->
+  <path d="M300 600 L320 580 L340 590 L360 600 Z" fill="url(#fgRockGrad)"/>
+  <path d="M500 600 L520 570 L550 585 L570 600 Z" fill="url(#fgRockGrad)"/>
+  
+  <!-- Smoke/steam columns -->
+  <g>
+    <!-- Steam from lava 1 -->
+    <ellipse cx="200" cy="520" rx="40" ry="60" fill="url(#smokeGrad)"/>
+    <ellipse cx="220" cy="480" rx="30" ry="50" fill="url(#smokeGrad)"/>
+    <ellipse cx="210" cy="430" rx="25" ry="40" fill="url(#smokeGrad)"/>
+    
+    <!-- Steam from lava 2 -->
+    <ellipse cx="450" cy="510" rx="45" ry="70" fill="url(#smokeGrad)"/>
+    <ellipse cx="440" cy="450" rx="35" ry="55" fill="url(#smokeGrad)"/>
+    <ellipse cx="460" cy="390" rx="28" ry="45" fill="url(#smokeGrad)"/>
+    
+    <!-- Steam from lava 3 -->
+    <ellipse cx="650" cy="530" rx="50" ry="65" fill="url(#smokeGrad)"/>
+    <ellipse cx="670" cy="470" rx="40" ry="55" fill="url(#smokeGrad)"/>
+    <ellipse cx="660" cy="410" rx="30" ry="45" fill="url(#smokeGrad)"/>
+  </g>
+  
+  <!-- Floating embers (larger, closer) -->
+  <g>
+    <circle cx="80" cy="300" r="3" fill="#FF8800" opacity="0.7"/>
+    <circle cx="180" cy="250" r="2.5" fill="#FFAA00" opacity="0.6"/>
+    <circle cx="320" cy="280" r="3.5" fill="#FF6600" opacity="0.7"/>
+    <circle cx="450" cy="220" r="2.8" fill="#FF9900" opacity="0.65"/>
+    <circle cx="580" cy="300" r="3.2" fill="#FF7700" opacity="0.7"/>
+    <circle cx="720" cy="260" r="2.5" fill="#FFBB00" opacity="0.6"/>
+  </g>
+  
+  <!-- Spark trails -->
+  <g stroke="#FF8800" stroke-width="1" fill="none" opacity="0.4">
+    <path d="M100 350 Q110 340 105 320 Q100 300 110 280"/>
+    <path d="M400 320 Q410 305 405 285 Q398 265 408 245"/>
+    <path d="M600 340 Q615 325 608 300 Q600 280 615 260"/>
+  </g>
+  
+  <!-- Heat distortion lines (subtle) -->
+  <g stroke="#FF4400" stroke-width="0.5" fill="none" opacity="0.15">
+    <path d="M0 500 Q200 490 400 505 Q600 520 800 500"/>
+    <path d="M0 480 Q200 470 400 485 Q600 500 800 480"/>
+    <path d="M0 460 Q200 450 400 465 Q600 480 800 460"/>
+  </g>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Dark Fantasy Dragon - Side View -->
+  <defs>
+    <!-- Glow effect for eyes -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <!-- Gradient for body -->
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B0000"/>
+      <stop offset="50%" style="stop-color:#4A0000"/>
+      <stop offset="100%" style="stop-color:#2D0000"/>
+    </linearGradient>
+    <!-- Gradient for wing -->
+    <linearGradient id="wingGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#6B0000"/>
+      <stop offset="100%" style="stop-color:#1A0000"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Wing (back, raised) -->
+  <path d="M28 8 L20 4 L18 12 L22 16 L26 14 L30 18 L32 24 L28 22 L24 20 L20 22 L18 28 L24 26 L32 28" 
+        fill="url(#wingGrad)" stroke="#1A0000" stroke-width="1"/>
+  
+  <!-- Tail -->
+  <path d="M10 38 Q4 42 2 38 Q4 36 8 34 Q6 32 4 28 Q8 30 12 32" 
+        fill="url(#bodyGrad)" stroke="#1A0000" stroke-width="0.5"/>
+  
+  <!-- Body -->
+  <ellipse cx="28" cy="36" rx="16" ry="10" fill="url(#bodyGrad)" stroke="#1A0000" stroke-width="1"/>
+  
+  <!-- Belly scales -->
+  <path d="M18 38 Q20 42 24 42 Q28 42 32 40 Q36 38 38 36" 
+        fill="none" stroke="#600000" stroke-width="0.5"/>
+  <path d="M20 40 Q24 43 28 42 Q32 41 36 38" 
+        fill="none" stroke="#500000" stroke-width="0.5"/>
+  
+  <!-- Back leg -->
+  <path d="M18 44 L16 52 L14 54 L18 54 L20 50 L22 44" 
+        fill="url(#bodyGrad)" stroke="#1A0000" stroke-width="0.5"/>
+  
+  <!-- Front leg -->
+  <path d="M36 42 L38 50 L36 54 L40 54 L42 48 L40 42" 
+        fill="url(#bodyGrad)" stroke="#1A0000" stroke-width="0.5"/>
+  
+  <!-- Neck -->
+  <path d="M40 32 Q46 28 50 26 Q52 24 54 26" 
+        fill="url(#bodyGrad)" stroke="#1A0000" stroke-width="1"/>
+  
+  <!-- Head -->
+  <ellipse cx="54" cy="24" rx="8" ry="6" fill="url(#bodyGrad)" stroke="#1A0000" stroke-width="1"/>
+  
+  <!-- Snout -->
+  <path d="M58 24 L64 22 L64 26 L60 28 Z" fill="url(#bodyGrad)" stroke="#1A0000" stroke-width="0.5"/>
+  
+  <!-- Nostril with smoke -->
+  <circle cx="62" cy="23" r="1" fill="#FF4400"/>
+  
+  <!-- Horns -->
+  <path d="M50 18 L48 10 L52 14" fill="#2D0000" stroke="#1A0000" stroke-width="0.5"/>
+  <path d="M54 18 L54 8 L58 12" fill="#2D0000" stroke="#1A0000" stroke-width="0.5"/>
+  
+  <!-- Eye (glowing) -->
+  <ellipse cx="56" cy="22" rx="3" ry="2.5" fill="#1A0000"/>
+  <ellipse cx="56" cy="22" rx="2" ry="1.5" fill="#FF6600" filter="url(#glow)"/>
+  <ellipse cx="57" cy="21.5" rx="0.8" ry="0.6" fill="#FFFF00"/>
+  
+  <!-- Spikes on back -->
+  <path d="M26 26 L28 20 L30 26" fill="#4A0000" stroke="#1A0000" stroke-width="0.5"/>
+  <path d="M32 26 L34 18 L36 26" fill="#4A0000" stroke="#1A0000" stroke-width="0.5"/>
+  <path d="M38 28 L40 22 L42 28" fill="#4A0000" stroke="#1A0000" stroke-width="0.5"/>
+</svg>

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 512" width="128" height="512">
+  <!-- Dark Stone Hell Gate with Glowing Runes -->
+  <defs>
+    <!-- Stone texture gradient -->
+    <linearGradient id="stoneGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1a1a1a"/>
+      <stop offset="30%" style="stop-color:#2d2d2d"/>
+      <stop offset="50%" style="stop-color:#1f1f1f"/>
+      <stop offset="70%" style="stop-color:#2a2a2a"/>
+      <stop offset="100%" style="stop-color:#151515"/>
+    </linearGradient>
+    
+    <!-- Lava/Rune glow -->
+    <filter id="runeGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Inner stone gradient -->
+    <radialGradient id="innerStone" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#333333"/>
+      <stop offset="100%" style="stop-color:#1a1a1a"/>
+    </radialGradient>
+    
+    <!-- Rune gradient -->
+    <linearGradient id="runeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6600"/>
+      <stop offset="50%" style="stop-color:#FF3300"/>
+      <stop offset="100%" style="stop-color:#CC0000"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Main pillar structure -->
+  <rect x="0" y="0" width="128" height="512" fill="url(#stoneGrad)"/>
+  
+  <!-- Stone blocks pattern -->
+  <g fill="none" stroke="#0a0a0a" stroke-width="2">
+    <!-- Horizontal lines -->
+    <line x1="0" y1="40" x2="128" y2="40"/>
+    <line x1="0" y1="90" x2="128" y2="90"/>
+    <line x1="0" y1="150" x2="128" y2="150"/>
+    <line x1="0" y1="200" x2="128" y2="200"/>
+    <line x1="0" y1="260" x2="128" y2="260"/>
+    <line x1="0" y1="310" x2="128" y2="310"/>
+    <line x1="0" y1="370" x2="128" y2="370"/>
+    <line x1="0" y1="420" x2="128" y2="420"/>
+    <line x1="0" y1="480" x2="128" y2="480"/>
+    
+    <!-- Vertical lines (staggered) -->
+    <line x1="64" y1="0" x2="64" y2="40"/>
+    <line x1="32" y1="40" x2="32" y2="90"/>
+    <line x1="96" y1="40" x2="96" y2="90"/>
+    <line x1="64" y1="90" x2="64" y2="150"/>
+    <line x1="32" y1="150" x2="32" y2="200"/>
+    <line x1="96" y1="150" x2="96" y2="200"/>
+    <line x1="64" y1="200" x2="64" y2="260"/>
+    <line x1="32" y1="260" x2="32" y2="310"/>
+    <line x1="96" y1="260" x2="96" y2="310"/>
+    <line x1="64" y1="310" x2="64" y2="370"/>
+    <line x1="32" y1="370" x2="32" y2="420"/>
+    <line x1="96" y1="370" x2="96" y2="420"/>
+    <line x1="64" y1="420" x2="64" y2="480"/>
+    <line x1="32" y1="480" x2="32" y2="512"/>
+    <line x1="96" y1="480" x2="96" y2="512"/>
+  </g>
+  
+  <!-- Cracks in stone -->
+  <g fill="none" stroke="#0f0f0f" stroke-width="1">
+    <path d="M20 0 L25 15 L18 30 L28 45"/>
+    <path d="M100 80 L95 95 L102 115 L90 130"/>
+    <path d="M50 180 L55 200 L48 220 L60 240"/>
+    <path d="M80 300 L75 320 L85 340 L70 360"/>
+    <path d="M30 400 L40 420 L32 440 L45 460"/>
+    <path d="M110 450 L100 470 L108 490 L95 510"/>
+  </g>
+  
+  <!-- Glowing Runes -->
+  <g filter="url(#runeGlow)" fill="url(#runeGrad)">
+    <!-- Rune 1 - Top -->
+    <path d="M54 20 L64 10 L74 20 L64 35 Z" stroke="#FF9900" stroke-width="1"/>
+    <circle cx="64" cy="22" r="3"/>
+    
+    <!-- Rune 2 -->
+    <path d="M50 70 L64 55 L78 70 L64 60 Z"/>
+    <line x1="54" y1="65" x2="74" y2="65" stroke="url(#runeGrad)" stroke-width="3"/>
+    
+    <!-- Rune 3 - Angular symbol -->
+    <path d="M55 120 L64 100 L73 120 M55 120 L64 140 L73 120" stroke="url(#runeGrad)" stroke-width="3" fill="none"/>
+    
+    <!-- Rune 4 -->
+    <circle cx="64" cy="175" r="12" fill="none" stroke="url(#runeGrad)" stroke-width="3"/>
+    <circle cx="64" cy="175" r="5"/>
+    
+    <!-- Rune 5 - Cross symbol -->
+    <path d="M64 220 L64 250 M50 235 L78 235" stroke="url(#runeGrad)" stroke-width="4" fill="none"/>
+    <circle cx="64" cy="235" r="8" fill="none" stroke="url(#runeGrad)" stroke-width="2"/>
+    
+    <!-- Rune 6 - Triangle -->
+    <path d="M44 295 L64 265 L84 295 Z" fill="none" stroke="url(#runeGrad)" stroke-width="3"/>
+    <circle cx="64" cy="285" r="4"/>
+    
+    <!-- Rune 7 - Eye symbol -->
+    <ellipse cx="64" cy="345" rx="18" ry="10" fill="none" stroke="url(#runeGrad)" stroke-width="3"/>
+    <circle cx="64" cy="345" r="5"/>
+    
+    <!-- Rune 8 - Zigzag -->
+    <path d="M45 390 L55 380 L65 400 L75 380 L85 390" stroke="url(#runeGrad)" stroke-width="3" fill="none"/>
+    
+    <!-- Rune 9 - Diamond -->
+    <path d="M64 430 L80 455 L64 480 L48 455 Z" fill="none" stroke="url(#runeGrad)" stroke-width="3"/>
+    <circle cx="64" cy="455" r="6"/>
+  </g>
+  
+  <!-- Edge shadows for depth -->
+  <rect x="0" y="0" width="8" height="512" fill="rgba(0,0,0,0.4)"/>
+  <rect x="120" y="0" width="8" height="512" fill="rgba(0,0,0,0.3)"/>
+  
+  <!-- Highlight on edge -->
+  <rect x="6" y="0" width="2" height="512" fill="rgba(60,60,60,0.3)"/>
+</svg>
